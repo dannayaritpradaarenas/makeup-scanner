@@ -1,0 +1,37 @@
+/* colores, fuentes y tamaños que se repiten */
+:root {
+  --fondo: #fcf4f8;
+  --texto: #141418;
+  --superficie: #fff8fc;
+  --superficie-2: #f8f0f6;
+  --borde: #e4d8e0;
+  --suave: #646b78;
+  --barra: rgba(252, 244, 248, 0.92);
+
+  --rosa: #f472b6;
+  --menta: #34d399;
+  --cielo: #60a5fa;
+  --ambar: #fbbf24;
+  --lila: #e879f9;
+  --error: #c81e4a;
+  --exito: #0b7a55;
+
+  --fuente-titulo: "Fraunces", Georgia, serif;
+  --fuente-texto: "Manrope", "Segoe UI", sans-serif;
+
+  --redondo: 2rem;
+  --sombra: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* modo oscuro */
+:root.oscuro {
+  --fondo: #100c12;
+  --texto: #f3f4f6;
+  --superficie: #140e18;
+  --superficie-2: #1a141e;
+  --borde: #342838;
+  --suave: #9ca3af;
+  --barra: rgba(16, 12, 18, 0.92);
+  --error: #fb7a9b;
+  --exito: #4ade9f;
+}
