@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Paso a paso para usar Makeup Scanner: luz, piel, escaneo y resultados.">
+    <title>Cómo usarla | Makeup Scanner</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&amp;family=Manrope:wght@300..800&amp;display=swap">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/tema.js"></script>
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenedor barra">
+        <a class="logo" href="index.html">
+          <span class="logo-icono"><span class="icono" data-icono="brillo"></span></span>
+          <span class="logo-texto">
+            <strong>Makeup Scanner</strong>
+            <small>Guía de uso + recomendaciones</small>
+          </span>
+        </a>
+
+        <nav class="menu" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="como-usarla.html" aria-current="page">Cómo usarla</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="diferencia.html">Diferencia</a></li>
+            <li><a href="terminos.html">Términos</a></li>
+          </ul>
+        </nav>
+
+        <div class="acciones">
+          <button class="boton-tema" id="boton-tema" type="button" aria-label="Cambiar tema, ahora: Claro">
+            <span class="sol"><span class="icono" data-icono="sol"></span></span>
+            <span class="luna"><span class="icono" data-icono="luna"></span></span>
+            <span class="texto-tema" id="texto-tema">Claro</span>
+          </button>
+          <button class="boton-menu" id="boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+            <span class="abrir"><span class="icono" data-icono="menu"></span></span>
+            <span class="cerrar"><span class="icono" data-icono="cerrar"></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="contenedor primera">
+        <div class="titulo">
+          <p class="etiqueta">Instructivo</p>
+          <h1>Cómo usar Makeup Scanner (paso a paso)</h1>
+          <p>Sigue este flujo y la app te dará recomendaciones más precisas: qué maquillaje usar, cómo aplicarlo y qué productos buscar.</p>
+        </div>
+        <div class="con-lateral">
+          <aside class="tarjeta lateral">
+            <img src="assets/img/luz-ventana.svg" width="280" height="180" alt="Persona frente a una ventana con luz natural">
+            <h2>Checklist rápido</h2>
+            <ul class="lista-check">
+              <li><span class="icono" data-icono="camara"></span><span>Luz estable + lente limpia</span></li>
+              <li><span class="icono" data-icono="escaner"></span><span>Rostro centrado y quieto 2–3s</span></li>
+              <li><span class="icono" data-icono="varita"></span><span>Resultados por capas, no de una sola vez</span></li>
+              <li><span class="icono" data-icono="lista"></span><span>Guarda tu rutina y repite</span></li>
+            </ul>
+            <p class="aviso"><span class="icono" data-icono="alerta"></span><span>Makeup Scanner ofrece recomendaciones de belleza. No reemplaza asesoría médica o dermatológica.</span></p>
+            <div class="botones botones-columna">
+              <a class="boton boton-fuerte" href="index.html">Volver al inicio</a>
+              <a class="boton" href="terminos.html">Ver términos</a>
+            </div>
+          </aside>
+          <div class="columna">
+            <article class="tarjeta">
+              <h2>1) Prepara el entorno</h2>
+              <p>Mejorar precisión: la IA depende de luz y nitidez.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Busca luz natural indirecta (cerca de una ventana, sin sol directo).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Evita luces de colores o muy cálidas; si solo hay luz artificial, usa una blanca.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Limpia la lente de la cámara y apoya el codo para reducir movimiento.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si hay sombras fuertes, gira tu rostro 15–20° y vuelve a centrarte.</span></li>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Evita el modo retrato y filtros.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>2) Prepara tu piel</h2>
+              <p>El escaneo se interpreta mejor con piel "real", sin capas que confundan el tono.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Rostro limpio y seco; si usas skincare, espera 5–10 minutos para que asiente.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Retira accesorios que tapen: gafas, flequillo muy sobre la frente, gorra.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Si tienes mucha oleosidad en zona T, presiona ligeramente con papel para quitar brillo.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>No es obligatorio estar sin maquillaje, pero el diagnóstico de tono/subtono suele ser más confiable sin base.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>3) Permisos y privacidad</h2>
+              <p>Entender por qué se pide cámara y qué controles tienes.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Concede permiso de cámara solo dentro de la app; es necesario para capturar el rostro.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Revisa los ajustes de tu dispositivo para desactivar permisos cuando quieras.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Lee los avisos de privacidad: la app debe explicarte si procesa en el dispositivo o en la nube.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si compartes tu dispositivo, usa un perfil/usuario diferente o bloquea la app para mantener tu historial privado.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>4) Encuadre del rostro</h2>
+              <p>Asegurar que la IA vea frente, pómulos y mandíbula con proporción correcta.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Coloca el rostro centrado, a una distancia donde se vean mejillas y barbilla completas.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Mira a la cámara con expresión neutra; evita levantar mucho las cejas.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Mantén el teléfono estable durante 2–3 segundos para que la captura sea nítida.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si la app ofrece guía (óvalo), alinea frente y barbilla dentro del contorno.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>5) Escaneo y validación</h2>
+              <p>Capturar una imagen útil antes de generar recomendaciones.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Inicia el escaneo y espera el indicador de "calidad" (si existe).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Si falla, repite cambiando una sola variable: luz, distancia o estabilidad.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Haz 2 escaneos: uno frontal y otro con ligero giro para mejorar lectura de contorno.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si tu piel es muy brillante, baja un poco la exposición y repite.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>6) Lee los resultados (sin adivinar)</h2>
+              <p>Convertir el análisis en decisiones concretas.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Tono y subtono: determina si te favorecen bases neutras, cálidas u oliva/frías.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Zonas: identifica dónde necesitas cobertura (ojeras, rojeces) y dónde solo unificar.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Rasgos: forma del rostro y ojos para ubicar rubor, bronzer y sombras con intención.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si el subtono cambia entre escaneos, prioriza el que coincide con tu cuello y pecho, no con la mejilla.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>7) Recomendaciones de productos</h2>
+              <p>Elegir categorías y acabados adecuados (sin casarte con una marca).</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Base: elige cobertura según objetivo (día natural vs evento).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Corrector: ilumina sin resecar; cambia textura para ojeras vs granitos.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Rubor/bronzer: define pómulo y calidez; la ubicación cambia el efecto del rostro.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Sombras/labios: equilibra el look (si ojos intensos, labios suaves y viceversa).</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si tienes piel sensible, prioriza fórmulas sin fragancia y prueba de parche.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>8) Aplicación (orden recomendado)</h2>
+              <p>Lograr un acabado prolijo con menos producto.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Pre-base/primer (opcional) → base ligera por capas.</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Corrector solo donde hace falta → sellado localizado (zona T/ojeras).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Rubor → bronzer/contorno → iluminador (si aplica).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Cejas → sombras → delineado/mascara → labial.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Menos es más: si algo se ve "pesado", difumina con esponja húmeda y no agregues capas.</span></li>
+                </ul>
+              </details>
+            </article>
+            <article class="tarjeta">
+              <h2>9) Guarda el look y crea rutina</h2>
+              <p>Repetir resultados: el mejor maquillaje es el que puedes hacer rápido.</p>
+              <ul class="lista-check">
+                <li><span class="icono" data-icono="check"></span><span>Guarda el look "día" (rápido) y el look "noche" (más marcado).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Anota qué productos funcionaron mejor (duración, oxidación, comodidad).</span></li>
+                <li><span class="icono" data-icono="check"></span><span>Repite el escaneo cuando cambie tu iluminación habitual o tu skincare.</span></li>
+              </ul>
+              <details class="tips">
+                <summary>Tips pro</summary>
+                <ul>
+                  <li><span class="icono" data-icono="bombillo"></span><span>Si notas oxidación en base, prueba un tono menos cálido o cambia el primer.</span></li>
+                </ul>
+              </details>
+            </article>
+          </div>
+        </div>
+        <div class="tarjeta dos-columnas-iguales">
+          <div>
+            <p class="pastilla"><span class="icono" data-icono="brillo"></span>Resultado esperado</p>
+            <h2>Un look que puedes repetir</h2>
+            <p>
+              La mejor recomendación es la que te deja un proceso: qué decidir primero, cómo probar, y cómo ajustar si
+              cambia tu piel o tu iluminación.
+            </p>
+          </div>
+          <div class="subtarjeta">
+            <h3>Mini rutina sugerida</h3>
+            <ol class="rutina">
+              <li>Base ligera por capas (no de una).</li>
+              <li>Corrector solo donde necesitas.</li>
+              <li>Rubor alto para levantar el rostro.</li>
+              <li>Sombras suaves + máscara.</li>
+              <li>Labial hidratante para equilibrar.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <div class="pie-arriba">
+          <div>
+            <p class="pie-titulo">Makeup Scanner</p>
+            <p class="suave">Instructivo para escanear tu rostro con IA y elegir maquillaje con confianza.</p>
+          </div>
+          <ul class="pie-enlaces">
+            <li><a href="como-usarla.html">Cómo usarla</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="diferencia.html">Diferencia</a></li>
+            <li><a href="terminos.html">Términos</a></li>
+          </ul>
+        </div>
+        <div class="pie-abajo">
+          <span>© 2026 Makeup Scanner</span>
+          <span>Android e iOS</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/iconos.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

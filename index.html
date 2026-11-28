@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Makeup Scanner: guía para usar la app que escanea tu rostro con IA, recomienda maquillaje y sugiere productos para Android e iOS.">
+    <title>Makeup Scanner</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&amp;family=Manrope:wght@300..800&amp;display=swap">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- el tema va aca arriba para que no parpadee en blanco -->
+    <script src="js/tema.js"></script>
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenedor barra">
+        <a class="logo" href="index.html">
+          <span class="logo-icono"><span class="icono" data-icono="brillo"></span></span>
+          <span class="logo-texto">
+            <strong>Makeup Scanner</strong>
+            <small>Guía de uso + recomendaciones</small>
+          </span>
+        </a>
+
+        <nav class="menu" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="como-usarla.html">Cómo usarla</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="diferencia.html">Diferencia</a></li>
+            <li><a href="terminos.html">Términos</a></li>
+          </ul>
+        </nav>
+
+        <div class="acciones">
+          <button class="boton-tema" id="boton-tema" type="button" aria-label="Cambiar tema, ahora: Claro">
+            <span class="sol"><span class="icono" data-icono="sol"></span></span>
+            <span class="luna"><span class="icono" data-icono="luna"></span></span>
+            <span class="texto-tema" id="texto-tema">Claro</span>
+          </button>
+          <button class="boton-menu" id="boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+            <span class="abrir"><span class="icono" data-icono="menu"></span></span>
+            <span class="cerrar"><span class="icono" data-icono="cerrar"></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- portada -->
+      <section class="contenedor primera">
+        <div class="portada">
+          <div class="portada-texto">
+            <p class="pastilla"><span class="punto"></span>Android e iOS · Análisis con IA · 3 rostros gratis al mes</p>
+            <h1>Escanea tu rostro. Elige maquillaje con intención.</h1>
+            <p class="intro">
+              Makeup Scanner te guía como un instructivo: desde cómo preparar la luz, hasta cómo interpretar los resultados
+              de IA para escoger técnicas y productos que sí te favorecen.
+            </p>
+            <div class="botones">
+              <button class="boton boton-fuerte" type="button" data-tienda="iOS"><span class="icono" data-icono="descarga"></span>Descargar en iOS</button>
+              <button class="boton" type="button" data-tienda="Android"><span class="icono" data-icono="camara"></span>Disponible en Android</button>
+            </div>
+            <ul class="ventajas">
+              <li><span class="icono" data-icono="check"></span><span>Guía paso a paso</span></li>
+              <li><span class="icono" data-icono="check"></span><span>Rutina día/noche</span></li>
+              <li><span class="icono" data-icono="check"></span><span>Productos recomendados</span></li>
+            </ul>
+            <a class="enlace" href="como-usarla.html">Ver el instructivo completo<span class="icono" data-icono="flecha"></span></a>
+          </div>
+          <img class="portada-img" src="assets/img/rostro-escaneo.svg" width="360" height="400" alt="Ilustración de un rostro dentro del marco de escaneo de la app">
+        </div>
+      </section>
+
+      <section class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Por qué funciona</p>
+          <h2>Una guía clara para que la IA sea útil</h2>
+          <p>El objetivo no es "adivinar" tu maquillaje, sino darte un proceso repetible para que puedas lograr un resultado real y consistente.</p>
+        </div>
+        <div class="rejilla rejilla-3">
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="brillo"></span></span>
+            <div>
+              <h3>IA que entiende tu rostro</h3>
+              <p>Detecta rasgos, tono y zonas clave para sugerir técnicas y productos acordes a ti.</p>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="varita"></span></span>
+            <div>
+              <h3>Recomendaciones accionables</h3>
+              <p>No es solo "qué color": te indica qué aplicar, dónde y en qué orden para lograr el look.</p>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="privacidad"></span></span>
+            <div>
+              <h3>Privacidad por diseño</h3>
+              <p>Te explicamos permisos, uso de cámara y buenas prácticas para mantener el control de tus datos.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- como se usa la app -->
+      <section class="contenedor">
+        <div class="dos-columnas">
+          <div>
+            <p class="etiqueta">Cómo se usa</p>
+            <h2>Del escaneo al look final</h2>
+            <p class="suave">En la app el flujo es simple, pero el resultado mejora muchísimo si sigues los detalles correctos.</p>
+            <div class="botones">
+              <button class="boton boton-fuerte" type="button" data-tienda="iOS"><span class="icono" data-icono="descarga"></span>Descargar en iOS</button>
+              <button class="boton" type="button" data-tienda="Android"><span class="icono" data-icono="camara"></span>Disponible en Android</button>
+            </div>
+            <img class="img-app" src="assets/img/app-resultados.svg" width="300" height="340" alt="Celular mostrando los resultados del análisis con tonos sugeridos">
+          </div>
+          <ol class="pasos">
+            <li>
+              <span class="numero">1</span>
+              <div>
+                <h3>Prepara tu piel</h3>
+                <p>Luz, limpieza y postura para un escaneo preciso.</p>
+              </div>
+            </li>
+            <li>
+              <span class="numero">2</span>
+              <div>
+                <h3>Escanea en segundos</h3>
+                <p>Encuadre guiado y estabilidad con la cámara.</p>
+              </div>
+            </li>
+            <li>
+              <span class="numero">3</span>
+              <div>
+                <h3>Analiza y explica</h3>
+                <p>Resultados claros: tono/subtono, zonas, sugerencias.</p>
+              </div>
+            </li>
+            <li>
+              <span class="numero">4</span>
+              <div>
+                <h3>Recomienda productos</h3>
+                <p>Categorías y criterios: base, corrector, rubor, sombras y labial.</p>
+              </div>
+            </li>
+            <li>
+              <span class="numero">5</span>
+              <div>
+                <h3>Guarda tu rutina</h3>
+                <p>Crea un look de día y otro de noche con seguimiento.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- recomendador, la logica esta en js/recomendador.js -->
+      <section class="contenedor" id="recomendador">
+        <div class="titulo">
+          <p class="etiqueta">Pruébalo</p>
+          <h2>¿Qué maquillaje te va mejor?</h2>
+          <p>Escoge tu subtono, tu tipo de piel y la ocasión para ver una sugerencia rápida.</p>
+        </div>
+        <div class="recomendador">
+          <form class="tarjeta" id="form-recomendador">
+            <div class="campo">
+              <label for="subtono">Subtono</label>
+              <select id="subtono" name="subtono">
+                <option value="calido">Cálido</option>
+                <option value="frio">Frío</option>
+                <option value="neutro">Neutro</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="piel">Tipo de piel</label>
+              <select id="piel" name="piel">
+                <option value="grasa">Grasa</option>
+                <option value="seca">Seca</option>
+                <option value="mixta">Mixta</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="ocasion">Ocasión</label>
+              <select id="ocasion" name="ocasion">
+                <option value="dia">Día</option>
+                <option value="noche">Noche</option>
+              </select>
+            </div>
+            <button class="boton boton-fuerte" type="submit">Ver sugerencia</button>
+          </form>
+          <div class="tarjeta" aria-live="polite">
+            <h3>Tu sugerencia</h3>
+            <p id="texto-sugerencia">Todavía no has escogido nada.</p>
+            <ul class="lista-sugerencia" id="lista-sugerencia"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- planes y precios -->
+      <section class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Planes</p>
+          <h2>Empieza gratis y luego elige un plan asequible</h2>
+          <p>La idea es que cualquiera pueda probar Makeup Scanner sin riesgo, y que subir de plan siga siendo accesible.</p>
+        </div>
+        <div class="rejilla rejilla-3">
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="precio"></span></span>
+            <div>
+              <h3>Gratis</h3>
+              <p class="destacado">3 rostros al mes</p>
+              <p>Perfecto para probar la IA, entender el análisis facial y validar si las recomendaciones te sirven.</p>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="precio"></span></span>
+            <div>
+              <h3>Planes asequibles</h3>
+              <p class="destacado">desde $4.99/mes</p>
+              <p>Pensados para seguir usando la app sin pagar de más, con más análisis y más profundidad.</p>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-icono">
+            <span class="caja-icono"><span class="icono" data-icono="precio"></span></span>
+            <div>
+              <h3>Valor real</h3>
+              <p class="destacado">menos prueba y error</p>
+              <p>Ahorra compras impulsivas y te ayuda a elegir mejor tonos, productos y técnicas.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Productos</p>
+          <h2>Recomendaciones que se sienten humanas</h2>
+          <p>La IA sugiere categorías y criterios. Tú eliges el producto exacto según tu presupuesto, preferencias y disponibilidad.</p>
+        </div>
+        <div class="rejilla rejilla-5">
+          <article class="tarjeta">
+            <h3>Base</h3>
+            <ul class="puntos">
+              <li>Cobertura (ligera a alta)</li>
+              <li>Acabado (mate/satinado)</li>
+              <li>Subtono compatible</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Corrector</h3>
+            <ul class="puntos">
+              <li>1–2 tonos más claro para iluminar</li>
+              <li>Textura según zona</li>
+              <li>Sellado estratégico</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Rubor</h3>
+            <ul class="puntos">
+              <li>Color según subtono</li>
+              <li>Ubicación por forma del rostro</li>
+              <li>Textura en polvo o crema</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Sombras</h3>
+            <ul class="puntos">
+              <li>Paleta para tu contraste</li>
+              <li>Transiciones suaves</li>
+              <li>Profundidad en V externa</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Labial</h3>
+            <ul class="puntos">
+              <li>Equilibrio con el look</li>
+              <li>Duración vs hidratación</li>
+              <li>Perfilado para simetría</li>
+            </ul>
+          </article>
+        </div>
+        <div class="tarjeta llamado">
+          <div>
+            <h3>¿Lista para probarlo?</h3>
+            <p>Visita el instructivo completo o revisa por qué la propuesta se diferencia del resto, antes de descargar la app.</p>
+          </div>
+          <div class="botones">
+            <a class="boton boton-fuerte" href="como-usarla.html">Ir a "Cómo usarla"<span class="icono" data-icono="flecha"></span></a>
+            <a class="boton" href="diferencia.html">Ver la diferencia<span class="icono" data-icono="flecha"></span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- formulario de contacto -->
+      <section class="contenedor" id="contacto">
+        <div class="titulo">
+          <p class="etiqueta">Contacto</p>
+          <h2>Escríbenos</h2>
+          <p>Si tienes preguntas sobre el instructivo, la privacidad o las recomendaciones, déjanos tu mensaje.</p>
+        </div>
+        <form class="tarjeta formulario" id="form-contacto" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="error-nombre">
+            <span class="error" id="error-nombre"></span>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" autocomplete="email" required aria-describedby="error-correo">
+            <span class="error" id="error-correo"></span>
+          </div>
+          <div class="campo campo-ancho">
+            <label for="motivo">Motivo</label>
+            <select id="motivo" name="motivo" required aria-describedby="error-motivo">
+              <option value="">Selecciona una opción</option>
+              <option value="duda">Duda de uso</option>
+              <option value="error">Reporte de error</option>
+              <option value="sugerencia">Sugerencia</option>
+            </select>
+            <span class="error" id="error-motivo"></span>
+          </div>
+          <div class="campo campo-ancho">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" maxlength="300" required aria-describedby="error-mensaje contador"></textarea>
+            <span class="contador" id="contador">0 / 300</span>
+            <span class="error" id="error-mensaje"></span>
+          </div>
+          <div class="campo campo-ancho">
+            <div class="casilla">
+              <input type="checkbox" id="acepto" name="acepto" required aria-describedby="error-acepto">
+              <label for="acepto">Acepto los <a href="terminos.html">términos y condiciones</a></label>
+            </div>
+            <span class="error" id="error-acepto"></span>
+          </div>
+          <button class="boton boton-fuerte" type="submit">Enviar mensaje</button>
+          <p class="exito" id="mensaje-exito" role="status"></p>
+        </form>
+      </section>
+
+      <dialog class="modal" id="modal-tienda" aria-labelledby="modal-titulo">
+        <h2 id="modal-titulo">Descarga</h2>
+        <p id="modal-texto"></p>
+        <button class="boton boton-fuerte" id="cerrar-modal" type="button">Entendido</button>
+      </dialog>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <div class="pie-arriba">
+          <div>
+            <p class="pie-titulo">Makeup Scanner</p>
+            <p class="suave">Instructivo para escanear tu rostro con IA y elegir maquillaje con confianza.</p>
+          </div>
+          <ul class="pie-enlaces">
+            <li><a href="como-usarla.html">Cómo usarla</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="diferencia.html">Diferencia</a></li>
+            <li><a href="terminos.html">Términos</a></li>
+          </ul>
+        </div>
+        <div class="pie-abajo">
+          <span>© 2026 Makeup Scanner</span>
+          <span>Android e iOS</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- script.js va de ultimo porque usa los demas -->
+    <script src="js/iconos.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/recomendador.js"></script>
+    <script src="js/formulario.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
